@@ -19,6 +19,7 @@ object Fork : GitVcsRoot({
 
 object Plaindoll : BuildType({
     name = "Plaindoll Maven"
+    artifactRules = "target/plaindoll-*.jar => artifacts"
     vcs { root(Fork) }
     steps {
         maven {
