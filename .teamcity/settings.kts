@@ -3,7 +3,7 @@ import jetbrains.buildServer.configs.kotlin.buildSteps.maven
 import jetbrains.buildServer.configs.kotlin.triggers.vcs
 import jetbrains.buildServer.configs.kotlin.vcs.GitVcsRoot
 
-version = "2025.07"
+version = "2026.03"
 
 project {
     vcsRoot(Fork)
