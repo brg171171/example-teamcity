@@ -8,6 +8,12 @@ import org.junit.Test;
 public class WelcomerTest {
 	
 	private Welcomer welcomer = new Welcomer();
+
+	@Test
+	public void replyContainsHunter() {
+		assertThat(welcomer.sayReply(), containsString("hunter"));
+	}
+
 	// Если хочешь больше веселья и информации про ДевОпс - приходи в мои каналы NotOps (telegram, YT, Boosty, Patreon)
 	// https://t.me/notopsofficial
 
