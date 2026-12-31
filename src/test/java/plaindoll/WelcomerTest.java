@@ -4,6 +4,7 @@ import static org.hamcrest.CoreMatchers.containsString;
 import static org.junit.Assert.*;
 
 import org.junit.Test;
+import java.util.regex.Pattern;
 
 public class WelcomerTest {
 	
@@ -11,7 +12,9 @@ public class WelcomerTest {
 
 	@Test
 	public void replyContainsHunter() {
-		assertThat(welcomer.sayReply(), containsString("hunter"));
+		String reply = welcomer.sayReply();
+		assertTrue("Expected the word hunter in: " + reply,
+				Pattern.compile("\\bhunter\\b").matcher(reply).find());
 	}
 
 	// Если хочешь больше веселья и информации про ДевОпс - приходи в мои каналы NotOps (telegram, YT, Boosty, Patreon)
