@@ -22,6 +22,11 @@ object Plaindoll : BuildType({
     id("Build")
     name = "Build"
     artifactRules = "target/plaindoll-*.jar => artifacts"
+    params {
+        param("env.NEXUS_URL", DslContext.getParameter("nexus.url", ""))
+        param("env.NEXUS_USER", DslContext.getParameter("nexus.user", ""))
+        password("env.NEXUS_PASSWORD", DslContext.getParameter("nexus.password.ref", ""))
+    }
     vcs { root(Fork) }
     steps {
         maven {
