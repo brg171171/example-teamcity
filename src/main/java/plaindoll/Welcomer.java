@@ -1,6 +1,10 @@
 package plaindoll;
 
 public class Welcomer{
+	public String sayReply() {
+		return "The gate is open, hunter. Come in.";
+	}
+
 	// Если хочешь больше веселья и информации про ДевОпс - приходи в мои каналы NotOps (telegram, YT, Boosty, Patreon)
 	// https://t.me/notopsofficial
 	public String sayWelcome() {
