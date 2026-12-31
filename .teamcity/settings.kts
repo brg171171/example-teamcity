@@ -11,14 +11,16 @@ project {
 }
 
 object Fork : GitVcsRoot({
-    name = "brg171171/example-teamcity"
+    id("HttpsGithubComBrg171171exampleTeamcityGitRefsHeadsMaster")
+    name = "https://github.com/brg171171/example-teamcity.git#refs/heads/master"
     url = "https://github.com/brg171171/example-teamcity.git"
     branch = "refs/heads/master"
-    branchSpec = "+:refs/heads/(*)"
+    branchSpec = "+:refs/heads/*"
 })
 
 object Plaindoll : BuildType({
-    name = "Plaindoll Maven"
+    id("Build")
+    name = "Build"
     artifactRules = "target/plaindoll-*.jar => artifacts"
     vcs { root(Fork) }
     steps {
